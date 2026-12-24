@@ -1,0 +1,73 @@
+{
+  "id": "rift_shrine",
+  "name": "裂隙古坛",
+  "worldview_label": "裂隙交界",
+  "description": "古石鸟居与赛博霓虹能量管线交错的裂隙竞技场。含反弹屏障、定时落雷预警与裂隙能量球。",
+  "bounds": {
+    "left": 38.0,
+    "right": 442.0,
+    "floor_y": 236.0,
+    "ceiling_y": 16.0
+  },
+  "rim_light": {
+    "color": "#7b6dff",
+    "strength": 0.42,
+    "dir_x": 0.0,
+    "dir_y": -1.0
+  },
+  "assets": {
+    "bg_far": "res://content/stages/rift_shrine/assets/bg_far.png",
+    "bg_mid": "res://content/stages/rift_shrine/assets/bg_mid.png",
+    "floor": "res://content/stages/rift_shrine/assets/floor.png",
+    "props": "res://content/stages/rift_shrine/assets/props.png",
+    "hazard_fx": "res://content/stages/rift_shrine/assets/hazard_fx.png",
+    "thumbnail": "res://content/stages/rift_shrine/assets/thumbnail.png"
+  },
+  "audio": {
+    "ambient_hum": "res://content/stages/rift_shrine/audio/ambient_hum.wav",
+    "hazard_warn": "res://content/stages/rift_shrine/audio/hazard_warn.wav",
+    "hazard_blast": "res://content/stages/rift_shrine/audio/hazard_blast.wav",
+    "buff_pickup": "res://content/stages/rift_shrine/audio/buff_pickup.wav",
+    "wall_bounce": "res://content/stages/rift_shrine/audio/wall_bounce.wav"
+  },
+  "hook": "res://content/stages/rift_shrine/hook.gd",
+  "bounce_walls": {
+    "enabled": true,
+    "bounce_vx": 185.0,
+    "bounce_vy": -190.0,
+    "hitstun": 24,
+    "bonus_damage": 28,
+    "color": "#5be7ff"
+  },
+  "hazards": [
+    {
+      "id": "rift_lightning",
+      "interval_frames": 420,
+      "initial_delay_frames": 240,
+      "warning_frames": 90,
+      "active_frames": 18,
+      "width": 54.0,
+      "damage": 75,
+      "knockback_x": 110.0,
+      "knockback_y": -230.0,
+      "hitstun": 22,
+      "color": "#ff55a3"
+    }
+  ],
+  "pickups": [
+    {
+      "id": "rift_energy_orb",
+      "interval_frames": 540,
+      "initial_delay_frames": 180,
+      "lifetime_frames": 360,
+      "radius": 14.0,
+      "height_offset": 30.0,
+      "energy_charge_gain": 60,
+      "energy_points_gain": 0,
+      "heal": 0,
+      "buff_duration_frames": 300,
+      "buff_atk_mult": 1.15,
+      "color": "#4ef2d2"
+    }
+  ]
+}

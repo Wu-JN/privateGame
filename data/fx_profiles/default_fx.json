@@ -1,0 +1,67 @@
+{
+  "hit_profiles": {
+    "light": {
+      "hitstop": 4,
+      "shake_amp": 2.0,
+      "shake_frames": 6,
+      "flash_color": "#ffffff",
+      "spark_color": "#fff2a6",
+      "spark_count": 7,
+      "ring_radius": 10.0
+    },
+    "heavy": {
+      "hitstop": 7,
+      "shake_amp": 4.2,
+      "shake_frames": 11,
+      "flash_color": "#fff6cc",
+      "spark_color": "#ff9d42",
+      "spark_count": 12,
+      "ring_radius": 18.0
+    },
+    "special": {
+      "hitstop": 8,
+      "shake_amp": 5.0,
+      "shake_frames": 13,
+      "flash_color": "#b8f7ff",
+      "spark_color": "#4ef2d2",
+      "spark_count": 16,
+      "ring_radius": 24.0
+    },
+    "super": {
+      "hitstop": 11,
+      "shake_amp": 8.0,
+      "shake_frames": 20,
+      "flash_color": "#ffffff",
+      "spark_color": "#ff55a3",
+      "spark_count": 26,
+      "ring_radius": 36.0
+    },
+    "block": {
+      "hitstop": 4,
+      "shake_amp": 1.6,
+      "shake_frames": 5,
+      "flash_color": "#b3e5ff",
+      "spark_color": "#7ce7ff",
+      "spark_count": 6,
+      "ring_radius": 14.0
+    }
+  },
+  "worldview_tints": {
+    "xianxia": "#4ef2d2",
+    "cyber": "#ff8f32",
+    "daoist": "#ffd54f",
+    "rift": "#b76eff"
+  },
+  "audio": {
+    "guard": "res://data/fx_profiles/audio/guard.wav",
+    "guard_break": "res://data/fx_profiles/audio/guard_break.wav",
+    "dash": "res://data/fx_profiles/audio/dash.wav",
+    "jump": "res://data/fx_profiles/audio/jump.wav",
+    "ko": "res://data/fx_profiles/audio/ko.wav",
+    "round_start": "res://data/fx_profiles/audio/round_start.wav",
+    "super_freeze": "res://data/fx_profiles/audio/super_freeze.wav",
+    "ui_move": "res://data/fx_profiles/audio/ui_move.wav",
+    "ui_confirm": "res://data/fx_profiles/audio/ui_confirm.wav",
+    "ui_back": "res://data/fx_profiles/audio/ui_back.wav"
+  }
+}

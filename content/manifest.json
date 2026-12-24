@@ -1,0 +1,17 @@
+{
+  "schema_version": "2.1",
+  "match_rules": {
+    "max_energy_points": 3,
+    "starting_energy_points": 1,
+    "carry_energy_across_rounds": true
+  },
+  "fighters": [
+    "qingfeng_swordsman",
+    "iron_striker",
+    "caiwei"
+  ],
+  "stages": [
+    "rift_shrine"
+  ],
+  "fx_profile": "res://data/fx_profiles/default_fx.json"
+}
