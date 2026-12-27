@@ -1,0 +1,19 @@
+# Godot 4.8 cache & local editor data
+.godot/
+
+# Exported builds
+build/
+*.exe
+*.pck
+*.apk
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / temp files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp

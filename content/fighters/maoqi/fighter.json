@@ -1,0 +1,560 @@
+{
+  "format_version": 3,
+  "id": "maoqi",
+  "name": "铆七",
+  "title": "蒸汽拳师",
+  "role": "近身压制 · 破防浮空",
+  "worldview": "steam",
+  "worldview_label": "蒸汽工业",
+  "color_primary": "#ff983c",
+  "color_secondary": "#5282ad",
+  "passive_name": "炉压",
+  "passive_desc": "格挡或重击积压，下一次技能每层增加 12% 伤害。",
+  "stats": {
+    "max_hp": 1080,
+    "move_speed": 127,
+    "dash_speed": 268,
+    "dash_frames": 11,
+    "jump_velocity": -345,
+    "gravity": 1030,
+    "weight": 1.09,
+    "power_rating": 5,
+    "speed_rating": 3
+  },
+  "hurtbox": {
+    "x": -14,
+    "y": -65,
+    "w": 28,
+    "h": 65
+  },
+  "crouch_hurtbox": {
+    "x": -16,
+    "y": -41,
+    "w": 32,
+    "h": 41
+  },
+  "pushbox": {
+    "x": -12,
+    "y": -51,
+    "w": 24,
+    "h": 51
+  },
+  "assets": {
+    "spritesheet": "res://content/fighters/maoqi/assets/spritesheet.png",
+    "alt_sheet": "res://content/fighters/maoqi/assets/alt_sheet.png",
+    "portrait": "res://content/fighters/maoqi/assets/portrait.png",
+    "ult_cutin": "res://content/fighters/maoqi/assets/ult_cutin.png",
+    "meta": "res://content/fighters/maoqi/assets/meta.json"
+  },
+  "audio": {
+    "swing": "res://content/fighters/maoqi/audio/swing.wav",
+    "heavy_swing": "res://content/fighters/maoqi/audio/heavy_swing.wav",
+    "light_hit": "res://content/fighters/maoqi/audio/light_hit.wav",
+    "heavy_hit": "res://content/fighters/maoqi/audio/heavy_hit.wav",
+    "special": "res://content/fighters/maoqi/audio/special.wav",
+    "launcher": "res://content/fighters/maoqi/audio/launcher.wav",
+    "super": "res://content/fighters/maoqi/audio/super.wav",
+    "final_hit": "res://content/fighters/maoqi/audio/final_hit.wav"
+  },
+  "hook": "res://content/fighters/maoqi/hook.gd",
+  "moves": {
+    "light_1": {
+      "display_name": "直拳",
+      "anim": "light_1",
+      "startup": 5,
+      "active": 3,
+      "recovery": 8,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "chain_next": "light_2",
+      "cancel_into": [
+        "light_2",
+        "heavy_neutral",
+        "heavy_forward",
+        "heavy_down",
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          5,
+          13
+        ],
+        "block": [
+          5,
+          10
+        ],
+        "whiff": [
+          10,
+          13
+        ]
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 37,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":3,"vx":48,"vy":0},
+        {"type":"sfx","frame":3,"key":"swing"},
+        {"type":"vfx","frame":5,"kind":"piston","offset_x":21,"offset_y":-31,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":5,"id":"light_1_0","duration":3,"rect":{"x":1,"y":-53,"w":31,"h":43},"damage":45,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "light_2": {
+      "display_name": "摆拳",
+      "anim": "light_2",
+      "startup": 6,
+      "active": 4,
+      "recovery": 9,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "chain_next": "light_3",
+      "cancel_into": [
+        "light_3",
+        "heavy_neutral",
+        "heavy_forward",
+        "heavy_down",
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          6,
+          15
+        ],
+        "block": [
+          6,
+          12
+        ],
+        "whiff": [
+          12,
+          15
+        ]
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 40,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":4,"vx":66,"vy":0},
+        {"type":"sfx","frame":4,"key":"swing"},
+        {"type":"vfx","frame":6,"kind":"piston","offset_x":23,"offset_y":-31,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":6,"id":"light_2_0","duration":4,"rect":{"x":1,"y":-53,"w":33,"h":43},"damage":52,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "light_3": {
+      "display_name": "冲锤",
+      "anim": "light_3",
+      "startup": 7,
+      "active": 4,
+      "recovery": 12,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          7,
+          16
+        ],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 44,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":5,"vx":90,"vy":0},
+        {"type":"sfx","frame":5,"key":"swing"},
+        {"type":"vfx","frame":7,"kind":"piston","offset_x":26,"offset_y":-31,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":7,"id":"light_3_0","duration":4,"rect":{"x":1,"y":-53,"w":38,"h":43},"damage":63,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "light_forward": {
+      "display_name": "踏步拳",
+      "anim": "light_forward",
+      "startup": 7,
+      "active": 4,
+      "recovery": 10,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [
+        "heavy_neutral",
+        "heavy_forward",
+        "heavy_down",
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          7,
+          16
+        ],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 43,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":5,"vx":165,"vy":0},
+        {"type":"sfx","frame":5,"key":"swing"},
+        {"type":"vfx","frame":7,"kind":"piston","offset_x":25,"offset_y":-31,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":7,"id":"light_forward_0","duration":4,"rect":{"x":1,"y":-53,"w":36,"h":43},"damage":54,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "light_down": {
+      "display_name": "低身击",
+      "anim": "light_down",
+      "startup": 6,
+      "active": 4,
+      "recovery": 9,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [
+        "heavy_neutral",
+        "heavy_forward",
+        "heavy_down",
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          6,
+          15
+        ],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 38,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": true,
+      "blocks": [
+        {"type":"impulse","frame":4,"vx":35,"vy":0},
+        {"type":"sfx","frame":4,"key":"swing"},
+        {"type":"vfx","frame":6,"kind":"piston","offset_x":22,"offset_y":-9,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":6,"id":"light_down_0","duration":4,"rect":{"x":1,"y":-19,"w":32,"h":19},"damage":46,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"low","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "light_back": {
+      "display_name": "退步刺拳",
+      "anim": "light_back",
+      "startup": 7,
+      "active": 4,
+      "recovery": 10,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [
+        "heavy_neutral",
+        "heavy_forward",
+        "heavy_down",
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          7,
+          16
+        ],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 44,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":5,"vx":-90,"vy":0},
+        {"type":"sfx","frame":5,"key":"swing"},
+        {"type":"vfx","frame":7,"kind":"piston","offset_x":26,"offset_y":-31,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":7,"id":"light_back_0","duration":4,"rect":{"x":1,"y":-53,"w":38,"h":43},"damage":54,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "heavy_neutral": {
+      "display_name": "碎铁锤",
+      "anim": "heavy_neutral",
+      "startup": 9,
+      "active": 5,
+      "recovery": 14,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          9,
+          19
+        ],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee"
+      ],
+      "ai_range": 46,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":7,"vx":98,"vy":0},
+        {"type":"sfx","frame":7,"key":"heavy_swing"},
+        {"type":"vfx","frame":9,"kind":"piston","offset_x":28,"offset_y":-31,"scale":1,"color":"#ff983c"},
+        {"type":"hitbox","frame":9,"id":"heavy_neutral_0","duration":5,"rect":{"x":1,"y":-53,"w":40,"h":43},"damage":93,"chip_damage":0,"hitstun":21,"blockstun":12,"hitstop":7,"knockback_x":127,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"heavy","energy_gain":26,"block_energy_gain":7,"hit_sfx":"heavy_hit"}
+      ]
+    },
+    "heavy_forward": {
+      "display_name": "开炉",
+      "anim": "heavy_forward",
+      "startup": 12,
+      "active": 6,
+      "recovery": 19,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [
+        "skill_1",
+        "skill_2",
+        "skill_3"
+      ],
+      "cancel_windows": {
+        "hit": [
+          12,
+          23
+        ],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "guard_break",
+        "wall_bounce",
+        "dash"
+      ],
+      "ai_range": 62,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"vfx","frame":1,"kind":"guard_break_warn","offset_y":-58,"offset_x":11,"color":"#ff575c"},
+        {"type":"impulse","frame":7,"vx":292,"vy":0},
+        {"type":"sfx","frame":10,"key":"heavy_swing"},
+        {"type":"vfx","frame":12,"kind":"piston","offset_x":30,"offset_y":-31,"scale":1,"color":"#ff983c"},
+        {"type":"hitbox","frame":12,"id":"heavy_forward_0","duration":6,"rect":{"x":1,"y":-53,"w":43,"h":43},"damage":111,"chip_damage":0,"hitstun":21,"blockstun":12,"hitstop":7,"knockback_x":295,"knockback_y":-123,"launch":true,"wall_bounce":true,"guard_break":true,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"heavy","energy_gain":26,"block_energy_gain":7,"hit_sfx":"heavy_hit"}
+      ]
+    },
+    "heavy_down": {
+      "display_name": "挑铆",
+      "anim": "heavy_down",
+      "startup": 8,
+      "active": 6,
+      "recovery": 17,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [],
+      "cancel_windows": {
+        "hit": [],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "anti_air"
+      ],
+      "ai_range": 38,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":6,"vx":68,"vy":0},
+        {"type":"sfx","frame":6,"key":"heavy_swing"},
+        {"type":"vfx","frame":8,"kind":"uppercut","offset_x":22,"offset_y":-48,"scale":1,"color":"#ff983c"},
+        {"type":"hitbox","frame":8,"id":"heavy_down_0","duration":6,"rect":{"x":1,"y":-85,"w":32,"h":73},"damage":86,"chip_damage":0,"hitstun":21,"blockstun":12,"hitstop":7,"knockback_x":105,"knockback_y":-265,"launch":true,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"heavy","energy_gain":26,"block_energy_gain":7,"hit_sfx":"heavy_hit"}
+      ]
+    },
+    "air_light": {
+      "display_name": "蹬靴",
+      "anim": "air_light",
+      "startup": 6,
+      "active": 6,
+      "recovery": 9,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [],
+      "cancel_windows": {
+        "hit": [],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "fast"
+      ],
+      "ai_range": 40,
+      "air_only": true,
+      "ground_only": false,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"sfx","frame":4,"key":"swing"},
+        {"type":"vfx","frame":6,"kind":"piston","offset_x":24,"offset_y":-17,"scale":0.68,"color":"#ff983c"},
+        {"type":"hitbox","frame":6,"id":"air_light_0","duration":6,"rect":{"x":1,"y":-40,"w":34,"h":45},"damage":52,"chip_damage":0,"hitstun":16,"blockstun":8,"hitstop":4,"knockback_x":55,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"high","strength":"light","energy_gain":16,"block_energy_gain":7,"hit_sfx":"light_hit"}
+      ]
+    },
+    "air_heavy": {
+      "display_name": "沉锚",
+      "anim": "air_heavy",
+      "startup": 8,
+      "active": 8,
+      "recovery": 10,
+      "energy_cost": 0,
+      "energy_gain_whiff": 2,
+      "cancel_into": [],
+      "cancel_windows": {
+        "hit": [],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee"
+      ],
+      "ai_range": 44,
+      "air_only": true,
+      "ground_only": false,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"sfx","frame":6,"key":"heavy_swing"},
+        {"type":"vfx","frame":8,"kind":"piston","offset_x":26,"offset_y":-17,"scale":1,"color":"#ff983c"},
+        {"type":"hitbox","frame":8,"id":"air_heavy_0","duration":8,"rect":{"x":1,"y":-40,"w":38,"h":45},"damage":93,"chip_damage":0,"hitstun":21,"blockstun":12,"hitstop":7,"knockback_x":127,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":true,"hit_level":"high","strength":"heavy","energy_gain":26,"block_energy_gain":7,"hit_sfx":"heavy_hit"}
+      ]
+    },
+    "skill_1": {
+      "display_name": "泄压炮",
+      "anim": "skill_1",
+      "startup": 11,
+      "active": 5,
+      "recovery": 16,
+      "energy_cost": 1,
+      "energy_gain_whiff": 0,
+      "cancel_into": [],
+      "cancel_windows": {
+        "hit": [],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "ranged",
+        "projectile"
+      ],
+      "ai_range": 107,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"impulse","frame":9,"vx":83,"vy":0},
+        {"type":"sfx","frame":9,"key":"special"},
+        {"type":"projectile","frame":11,"id":"skill_1","offset_x":25,"offset_y":-36,"vx":275,"vy":0,"radius":17,"lifetime":23,"damage":119,"chip_damage":8,"hitstun":19,"blockstun":11,"hitstop":7,"knockback_x":175,"knockback_y":0,"strength":"special","energy_gain":4,"visual_style":"plasma","color":"#ff983c"},
+        {"type":"vfx","frame":11,"kind":"piston","offset_x":25,"offset_y":-31,"scale":1.1,"color":"#ff983c"}
+      ]
+    },
+    "skill_2": {
+      "display_name": "升炉重拳",
+      "anim": "skill_2",
+      "startup": 8,
+      "active": 12,
+      "recovery": 18,
+      "energy_cost": 2,
+      "energy_gain_whiff": 0,
+      "cancel_into": [],
+      "cancel_windows": {
+        "hit": [],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "anti_air"
+      ],
+      "ai_range": 43,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"invincible","frame":0,"duration":4},
+        {"type":"impulse","frame":6,"vx":182,"vy":0},
+        {"type":"sfx","frame":6,"key":"launcher"},
+        {"type":"impulse","frame":8,"vx":94,"vy":-242},
+        {"type":"vfx","frame":8,"kind":"uppercut","offset_x":25,"offset_y":-48,"scale":1.1,"color":"#ff983c"},
+        {"type":"hitbox","frame":8,"id":"skill_2_0","duration":12,"rect":{"x":1,"y":-85,"w":37,"h":73},"damage":176,"chip_damage":9,"hitstun":21,"blockstun":12,"hitstop":9,"knockback_x":105,"knockback_y":-265,"launch":true,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"special","energy_gain":0,"block_energy_gain":0,"hit_sfx":"heavy_hit"}
+      ]
+    },
+    "skill_3": {
+      "display_name": "熔核过载",
+      "anim": "skill_3",
+      "cinematic": {"duration": 144, "hits": [{"frame": 120, "id": "skill_3_1"}]},
+      "startup": 7,
+      "active": 25,
+      "recovery": 20,
+      "energy_cost": 3,
+      "energy_gain_whiff": 0,
+      "cancel_into": [],
+      "cancel_windows": {
+        "hit": [],
+        "block": [],
+        "whiff": []
+      },
+      "ai_tags": [
+        "melee",
+        "super"
+      ],
+      "ai_range": 60,
+      "air_only": false,
+      "ground_only": true,
+      "crouch_only": false,
+      "blocks": [
+        {"type":"invincible","frame":0,"duration":9},
+        {"type":"sfx","frame":0,"key":"super"},
+        {"type":"impulse","frame":5,"vx":260,"vy":0},
+        {"type":"vfx","frame":7,"kind":"piston","offset_x":37,"offset_y":-31,"scale":1.1,"color":"#ff983c"},
+        {"type":"hitbox","frame":7,"id":"skill_3_0","duration":4,"rect":{"x":-11,"y":-53,"w":65,"h":43},"damage":80,"chip_damage":9,"hitstun":23,"blockstun":14,"hitstop":5,"knockback_x":26,"knockback_y":0,"launch":false,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":false,"hit_level":"mid","strength":"heavy","energy_gain":0,"block_energy_gain":0,"hit_sfx":"heavy_hit"},
+        {"type":"vfx","frame":27,"kind":"core_final","offset_x":37,"offset_y":-31,"scale":1.45,"color":"#ff983c"},
+        {"type":"hitbox","frame":27,"id":"skill_3_1","duration":4,"rect":{"x":-11,"y":-53,"w":65,"h":43},"damage":215,"chip_damage":9,"hitstun":23,"blockstun":14,"hitstop":13,"knockback_x":295,"knockback_y":-123,"launch":true,"wall_bounce":false,"guard_break":false,"guard_break_stun":24,"knockdown":true,"hit_level":"mid","strength":"super","energy_gain":0,"block_energy_gain":0,"hit_sfx":"final_hit"}
+      ]
+    }
+  }
+}

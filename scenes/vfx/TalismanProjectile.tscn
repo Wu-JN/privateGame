@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/render/talisman_projectile.gd" id="1_tp"]
+
+[node name="TalismanProjectile" type="Node2D"]
+script = ExtResource("1_tp")
+
+[node name="Trail" type="Line2D" parent="."]
+
+[node name="Sparks" type="GPUParticles2D" parent="."]
+amount = 14
+lifetime = 0.35
+
+[node name="Sprite2D" type="Sprite2D" parent="."]

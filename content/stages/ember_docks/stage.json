@@ -1,0 +1,120 @@
+{
+  "id": "ember_docks",
+  "format_version": 3,
+  "name": "熔潮铸港",
+  "worldview_label": "蒸汽工业",
+  "description": "独占亮起的炉心 0.3 秒，获得半格能量。",
+  "bounds": {
+    "left": 48,
+    "right": 552,
+    "floor_y": 236,
+    "ceiling_y": 16
+  },
+  "rim_light": {
+    "color": "#ff9857",
+    "strength": 0.56,
+    "dir_x": -0.8,
+    "dir_y": -0.45
+  },
+  "assets": {
+    "bg_far": "res://content/stages/ember_docks/assets/bg_far.png",
+    "bg_mid": "res://content/stages/ember_docks/assets/bg_mid.png",
+    "floor": "res://content/stages/ember_docks/assets/floor.png",
+    "crane": "res://content/stages/ember_docks/assets/crane.png",
+    "gear": "res://content/stages/ember_docks/assets/gear.png",
+    "steam": "res://content/stages/ember_docks/assets/steam.png",
+    "pour": "res://content/stages/ember_docks/assets/pour.png",
+    "thumbnail": "res://content/stages/ember_docks/assets/thumbnail.png"
+  },
+  "layers": [
+    {
+      "key": "bg_far",
+      "mode": "still",
+      "x": -24,
+      "y": -98,
+      "speed": 0,
+      "parallax": 0.09
+    },
+    {
+      "key": "pour",
+      "mode": "pour",
+      "x": 136,
+      "y": 34,
+      "speed": 12,
+      "parallax": 0.09
+    },
+    {
+      "key": "crane",
+      "mode": "swing",
+      "x": 534,
+      "y": -47,
+      "speed": 0.73,
+      "parallax": 0.09
+    },
+    {
+      "key": "bg_mid",
+      "mode": "still",
+      "x": 48,
+      "y": -18,
+      "speed": 0,
+      "parallax": 0.36
+    },
+    {
+      "key": "gear",
+      "mode": "spin",
+      "x": 36,
+      "y": 237,
+      "speed": 8,
+      "parallax": 0.36
+    },
+    {
+      "key": "gear",
+      "mode": "spin",
+      "x": 759,
+      "y": 228,
+      "speed": -6,
+      "parallax": 0.36
+    },
+    {
+      "key": "steam",
+      "mode": "steam",
+      "x": 87,
+      "y": 250,
+      "speed": 8,
+      "parallax": 0.36
+    },
+    {
+      "key": "steam",
+      "mode": "steam",
+      "x": 731,
+      "y": 250,
+      "speed": 10,
+      "parallax": 0.36
+    },
+    {
+      "key": "floor",
+      "mode": "still",
+      "x": -24,
+      "y": 280
+    }
+  ],
+  "audio": {
+    "ambient_hum": "res://content/stages/ember_docks/audio/ambient_hum.wav",
+    "hazard_warn": "res://content/stages/ember_docks/audio/hazard_warn.wav",
+    "buff_pickup": "res://content/stages/ember_docks/audio/buff_pickup.wav"
+  },
+  "control_zone": {
+    "x": 300,
+    "width": 84,
+    "interval_frames": 720,
+    "warning_frames": 60,
+    "active_frames": 180,
+    "capture_frames": 18,
+    "energy_charge_gain": 50
+  },
+  "camera": {
+    "world_width": 600,
+    "zoom_start": 340,
+    "min_zoom": 0.8
+  }
+}

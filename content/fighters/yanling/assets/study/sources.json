@@ -1,0 +1,1410 @@
+[
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 1,
+    "source_bounds": [
+      28,
+      9,
+      248,
+      289
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      56,
+      29
+    ],
+    "placed_size": [
+      72,
+      84
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 2,
+    "source_bounds": [
+      339,
+      26,
+      249,
+      272
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      57,
+      34
+    ],
+    "placed_size": [
+      72,
+      79
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 3,
+    "source_bounds": [
+      649,
+      11,
+      256,
+      287
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      54,
+      30
+    ],
+    "placed_size": [
+      74,
+      83
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 4,
+    "source_bounds": [
+      962,
+      11,
+      255,
+      287
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      54,
+      30
+    ],
+    "placed_size": [
+      74,
+      83
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 5,
+    "source_bounds": [
+      29,
+      322,
+      249,
+      286
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      30
+    ],
+    "placed_size": [
+      72,
+      83
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 6,
+    "source_bounds": [
+      336,
+      328,
+      244,
+      283
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      61,
+      31
+    ],
+    "placed_size": [
+      71,
+      82
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 7,
+    "source_bounds": [
+      654,
+      324,
+      245,
+      288
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      61,
+      29
+    ],
+    "placed_size": [
+      71,
+      84
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 8,
+    "source_bounds": [
+      969,
+      332,
+      247,
+      279
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      32
+    ],
+    "placed_size": [
+      72,
+      81
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 9,
+    "source_bounds": [
+      32,
+      645,
+      246,
+      279
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      32
+    ],
+    "placed_size": [
+      72,
+      81
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 10,
+    "source_bounds": [
+      345,
+      643,
+      242,
+      283
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      61,
+      31
+    ],
+    "placed_size": [
+      70,
+      82
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 11,
+    "source_bounds": [
+      662,
+      641,
+      242,
+      285
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      61,
+      30
+    ],
+    "placed_size": [
+      70,
+      83
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 12,
+    "source_bounds": [
+      970,
+      641,
+      246,
+      284
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      30
+    ],
+    "placed_size": [
+      72,
+      83
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 13,
+    "source_bounds": [
+      15,
+      986,
+      249,
+      241
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      43
+    ],
+    "placed_size": [
+      72,
+      70
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 14,
+    "source_bounds": [
+      307,
+      991,
+      277,
+      236
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      56,
+      44
+    ],
+    "placed_size": [
+      81,
+      69
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 15,
+    "source_bounds": [
+      610,
+      994,
+      329,
+      235
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      48,
+      45
+    ],
+    "placed_size": [
+      96,
+      68
+    ]
+  },
+  {
+    "source": "exec-e7c65fc0-e44c-4008-b5c5-43eebbd3a5ac.png",
+    "cell": 16,
+    "source_bounds": [
+      949,
+      966,
+      284,
+      263
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      55,
+      37
+    ],
+    "placed_size": [
+      83,
+      76
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 1,
+    "source_bounds": [
+      36,
+      19,
+      214,
+      285
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      65,
+      29
+    ],
+    "placed_size": [
+      63,
+      84
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 2,
+    "source_bounds": [
+      347,
+      69,
+      235,
+      232
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      62,
+      45
+    ],
+    "placed_size": [
+      69,
+      68
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 3,
+    "source_bounds": [
+      663,
+      42,
+      221,
+      255
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      64,
+      38
+    ],
+    "placed_size": [
+      65,
+      75
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 4,
+    "source_bounds": [
+      976,
+      9,
+      215,
+      227
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      65,
+      46
+    ],
+    "placed_size": [
+      63,
+      67
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 5,
+    "source_bounds": [
+      27,
+      328,
+      229,
+      254
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      63,
+      38
+    ],
+    "placed_size": [
+      67,
+      75
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 6,
+    "source_bounds": [
+      338,
+      333,
+      265,
+      271
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      57,
+      33
+    ],
+    "placed_size": [
+      78,
+      80
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 7,
+    "source_bounds": [
+      643,
+      387,
+      238,
+      228
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      61,
+      46
+    ],
+    "placed_size": [
+      70,
+      67
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 8,
+    "source_bounds": [
+      973,
+      364,
+      229,
+      249
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      63,
+      40
+    ],
+    "placed_size": [
+      67,
+      73
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 9,
+    "source_bounds": [
+      28,
+      691,
+      227,
+      225
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      50,
+      47
+    ],
+    "placed_size": [
+      67,
+      66
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 10,
+    "source_bounds": [
+      328,
+      721,
+      240,
+      193
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      61,
+      56
+    ],
+    "placed_size": [
+      71,
+      57
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 11,
+    "source_bounds": [
+      651,
+      692,
+      232,
+      222
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      62,
+      48
+    ],
+    "placed_size": [
+      68,
+      65
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 12,
+    "source_bounds": [
+      967,
+      689,
+      255,
+      225
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      66,
+      47
+    ],
+    "placed_size": [
+      75,
+      66
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 13,
+    "source_bounds": [
+      28,
+      948,
+      231,
+      297
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      56,
+      25
+    ],
+    "placed_size": [
+      68,
+      88
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 14,
+    "source_bounds": [
+      338,
+      962,
+      230,
+      281
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      58,
+      30
+    ],
+    "placed_size": [
+      68,
+      83
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 15,
+    "source_bounds": [
+      638,
+      959,
+      250,
+      284
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      50,
+      29
+    ],
+    "placed_size": [
+      74,
+      84
+    ]
+  },
+  {
+    "source": "exec-9d0fda5c-dd33-464c-8f6b-79dc95c99796.png",
+    "cell": 16,
+    "source_bounds": [
+      969,
+      987,
+      236,
+      256
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      57,
+      38
+    ],
+    "placed_size": [
+      70,
+      75
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 1,
+    "source_bounds": [
+      25,
+      17,
+      204,
+      278
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      29
+    ],
+    "placed_size": [
+      62,
+      84
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 2,
+    "source_bounds": [
+      336,
+      22,
+      245,
+      273
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      64,
+      31
+    ],
+    "placed_size": [
+      74,
+      82
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 3,
+    "source_bounds": [
+      634,
+      22,
+      274,
+      273
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      63,
+      31
+    ],
+    "placed_size": [
+      83,
+      82
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 4,
+    "source_bounds": [
+      940,
+      37,
+      301,
+      256
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      63,
+      36
+    ],
+    "placed_size": [
+      91,
+      77
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 5,
+    "source_bounds": [
+      15,
+      319,
+      216,
+      291
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      59,
+      25
+    ],
+    "placed_size": [
+      65,
+      88
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 6,
+    "source_bounds": [
+      332,
+      335,
+      273,
+      272
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      70,
+      31
+    ],
+    "placed_size": [
+      82,
+      82
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 7,
+    "source_bounds": [
+      628,
+      336,
+      322,
+      274
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      65,
+      30
+    ],
+    "placed_size": [
+      97,
+      83
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 8,
+    "source_bounds": [
+      955,
+      349,
+      289,
+      257
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      67,
+      35
+    ],
+    "placed_size": [
+      87,
+      78
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 9,
+    "source_bounds": [
+      18,
+      642,
+      209,
+      272
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      31
+    ],
+    "placed_size": [
+      63,
+      82
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 10,
+    "source_bounds": [
+      312,
+      653,
+      267,
+      259
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      72,
+      35
+    ],
+    "placed_size": [
+      81,
+      78
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 11,
+    "source_bounds": [
+      597,
+      669,
+      352,
+      244
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      39
+    ],
+    "placed_size": [
+      106,
+      74
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 12,
+    "source_bounds": [
+      964,
+      644,
+      209,
+      270
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      65,
+      31
+    ],
+    "placed_size": [
+      63,
+      82
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 13,
+    "source_bounds": [
+      16,
+      955,
+      212,
+      276
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      30
+    ],
+    "placed_size": [
+      64,
+      83
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 14,
+    "source_bounds": [
+      315,
+      991,
+      228,
+      239
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      64,
+      41
+    ],
+    "placed_size": [
+      69,
+      72
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 15,
+    "source_bounds": [
+      612,
+      1024,
+      320,
+      207
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      49,
+      50
+    ],
+    "placed_size": [
+      97,
+      63
+    ]
+  },
+  {
+    "source": "exec-916e6e94-d512-4c3f-b44c-0549bfe33d92.png",
+    "cell": 16,
+    "source_bounds": [
+      962,
+      989,
+      230,
+      240
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      64,
+      40
+    ],
+    "placed_size": [
+      69,
+      73
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 1,
+    "source_bounds": [
+      24,
+      11,
+      251,
+      281
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      54,
+      29
+    ],
+    "placed_size": [
+      75,
+      84
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 2,
+    "source_bounds": [
+      327,
+      30,
+      270,
+      260
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      50,
+      35
+    ],
+    "placed_size": [
+      81,
+      78
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 3,
+    "source_bounds": [
+      671,
+      50,
+      196,
+      240
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      63,
+      41
+    ],
+    "placed_size": [
+      59,
+      72
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 4,
+    "source_bounds": [
+      975,
+      22,
+      238,
+      268
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      60,
+      33
+    ],
+    "placed_size": [
+      71,
+      80
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 5,
+    "source_bounds": [
+      15,
+      323,
+      278,
+      256
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      55,
+      36
+    ],
+    "placed_size": [
+      83,
+      77
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 6,
+    "source_bounds": [
+      322,
+      342,
+      291,
+      205
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      53,
+      52
+    ],
+    "placed_size": [
+      87,
+      61
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 7,
+    "source_bounds": [
+      639,
+      392,
+      288,
+      194
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      53,
+      55
+    ],
+    "placed_size": [
+      86,
+      58
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 8,
+    "source_bounds": [
+      944,
+      509,
+      303,
+      78
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      51,
+      90
+    ],
+    "placed_size": [
+      91,
+      23
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 9,
+    "source_bounds": [
+      6,
+      796,
+      300,
+      78
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      51,
+      90
+    ],
+    "placed_size": [
+      90,
+      23
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 10,
+    "source_bounds": [
+      329,
+      721,
+      277,
+      158
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      55,
+      66
+    ],
+    "placed_size": [
+      83,
+      47
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 11,
+    "source_bounds": [
+      676,
+      709,
+      198,
+      176
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      67,
+      60
+    ],
+    "placed_size": [
+      59,
+      53
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 12,
+    "source_bounds": [
+      989,
+      670,
+      181,
+      212
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      69,
+      50
+    ],
+    "placed_size": [
+      54,
+      63
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 13,
+    "source_bounds": [
+      21,
+      965,
+      221,
+      278
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      56,
+      30
+    ],
+    "placed_size": [
+      66,
+      83
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 14,
+    "source_bounds": [
+      327,
+      972,
+      234,
+      272
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      52,
+      32
+    ],
+    "placed_size": [
+      70,
+      81
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 15,
+    "source_bounds": [
+      638,
+      945,
+      243,
+      299
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      51,
+      24
+    ],
+    "placed_size": [
+      73,
+      89
+    ]
+  },
+  {
+    "source": "exec-4de46fe2-f8fb-455a-bab5-2feb192f99dc.png",
+    "cell": 16,
+    "source_bounds": [
+      958,
+      940,
+      248,
+      305
+    ],
+    "anchor": [
+      96,
+      113
+    ],
+    "placed_at": [
+      51,
+      22
+    ],
+    "placed_size": [
+      74,
+      91
+    ]
+  }
+]

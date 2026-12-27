@@ -1,0 +1,107 @@
+{
+  "id": "sky_rail",
+  "format_version": 3,
+  "name": "云海列车",
+  "worldview_label": "云上天境",
+  "description": "重击撞上机械护栏后可追击，每连段限一次。",
+  "bounds": {
+    "left": 48,
+    "right": 552,
+    "floor_y": 236,
+    "ceiling_y": 16
+  },
+  "rim_light": {
+    "color": "#fff3be",
+    "strength": 0.46,
+    "dir_x": -0.55,
+    "dir_y": -1
+  },
+  "assets": {
+    "bg_far": "res://content/stages/sky_rail/assets/bg_far.png",
+    "bg_mid": "res://content/stages/sky_rail/assets/bg_mid.png",
+    "cloud": "res://content/stages/sky_rail/assets/cloud.png",
+    "bridge": "res://content/stages/sky_rail/assets/bridge.png",
+    "floor": "res://content/stages/sky_rail/assets/floor.png",
+    "bumper": "res://content/stages/sky_rail/assets/bumper.png",
+    "steam": "res://content/stages/sky_rail/assets/steam.png",
+    "thumbnail": "res://content/stages/sky_rail/assets/thumbnail.png"
+  },
+  "layers": [
+    {
+      "key": "bg_far",
+      "mode": "still",
+      "x": -24,
+      "y": -98,
+      "speed": 0,
+      "parallax": 0.09
+    },
+    {
+      "key": "bg_mid",
+      "mode": "still",
+      "x": -24,
+      "y": -98,
+      "speed": 0,
+      "parallax": 0.35
+    },
+    {
+      "key": "cloud",
+      "mode": "scroll",
+      "x": 0,
+      "y": 177,
+      "speed": 23,
+      "parallax": 0.48
+    },
+    {
+      "key": "bridge",
+      "mode": "scroll",
+      "x": 0,
+      "y": 206,
+      "speed": 95,
+      "parallax": 0.55
+    },
+    {
+      "key": "floor",
+      "mode": "still",
+      "x": -24,
+      "y": 280
+    },
+    {
+      "key": "bumper",
+      "mode": "bumper",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "key": "steam",
+      "mode": "steam",
+      "x": 15,
+      "y": 303,
+      "speed": 12
+    },
+    {
+      "key": "steam",
+      "mode": "steam",
+      "x": 785,
+      "y": 303,
+      "speed": 11
+    }
+  ],
+  "audio": {
+    "ambient_hum": "res://content/stages/sky_rail/audio/ambient_hum.wav",
+    "wall_bounce": "res://content/stages/sky_rail/audio/wall_bounce.wav"
+  },
+  "bounce_walls": {
+    "enabled": true,
+    "bounce_vx": 174,
+    "bounce_vy": -202,
+    "hitstun": 26,
+    "bonus_damage": 0,
+    "color": "#93fff8"
+  },
+  "tunnel_period": 14,
+  "camera": {
+    "world_width": 600,
+    "zoom_start": 340,
+    "min_zoom": 0.8
+  }
+}
